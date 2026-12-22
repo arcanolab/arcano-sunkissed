@@ -1,10 +1,10 @@
 {
   "id": "arcano-sunkissed",
-  "title": "Sunkissed — Taverna e Estalagem (Arcano Lab)",
-  "version": "1.3.0",
+  "title": "Sunkissed — Tavern and Inn (Arcano Lab)",
+  "version": "1.0.0",
   "url": "https://github.com/arcanolab/arcano-sunkissed",
   "manifest": "https://github.com/arcanolab/arcano-sunkissed/releases/latest/download/module.json",
-  "download": "https://github.com/arcanolab/arcano-sunkissed/releases/download/v1.3.0/arcano-sunkissed.zip",
+  "download": "https://github.com/arcanolab/arcano-sunkissed/releases/download/v1.0.0/arcano-sunkissed.zip",
   "authors": [
     {
       "name": "Arcano Lab"
@@ -14,7 +14,7 @@
     "minimum": "14",
     "verified": "14"
   },
-  "description": "A Sunkissed, taverna e estalagem de Westruun (Tal'Dorei), em 4 níveis nativos do Foundry v14: porão, térreo, 1º andar e telhado. Portas e janelas animadas, portas secretas, luzes, sons por aproximação, trocas de andar, quedas, vagonetes, NPCs com ficha já nos lugares, diário do local com nota no mapa e playlists. Importação em um clique pelo compêndio de Aventura.",
+  "description": "The Sunkissed, a tavern and inn in Westruun (Tal'Dorei), built on 4 native Foundry v14 levels: cellar, ground floor, upper floor and roof. Animated doors and windows, secret doors, lights, proximity sounds, floor changes, falls, minecarts, NPCs with sheets already in place, a location journal pinned on the map and playlists. One-click import from the Adventure compendium.",
   "esmodules": [
     "scripts/main.mjs"
   ],
@@ -35,14 +35,14 @@
       {
         "id": "arcano-formas",
         "type": "module",
-        "reason": "Trocar a aparência das criadas (uniforme / sem disfarce) pelo token"
+        "reason": "Swap the maids' and Ulf's appearance (uniform / undisguised, barkeep / masked) from the token"
       }
     ]
   },
   "packs": [
     {
       "name": "sunkissed",
-      "label": "Sunkissed — Taverna e Estalagem",
+      "label": "Sunkissed — Tavern and Inn",
       "path": "packs/sunkissed",
       "type": "Adventure",
       "system": "dnd5e",

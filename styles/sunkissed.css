@@ -1,5 +1,4 @@
-/* Sunkissed (Arcano Lab) — estilo dos diários (as mesmas classes .aw-* dos diários de Westruun) */
-/* ===================== Diários v3 — leitura rápida (.aw-doc) ===================== */
+/* Sunkissed (Arcano Lab) — journal styles */
 .aw-doc { --aw-papel: #f7f1e3; --aw-tinta: #2b2118; --aw-suave: #6b5a45; --aw-ouro: #9a7a2c; --aw-azul: #1e3a6e; --aw-linha: #d9cba8;
   background: var(--aw-papel); color: var(--aw-tinta); padding: 14px 18px 18px; border-radius: 8px; border: 1px solid var(--aw-linha);
   font-size: 15px; line-height: 1.5; }
@@ -79,18 +78,15 @@
 .aw-loc { background: #fbf7ec; border: 1px solid var(--aw-linha); border-left: 4px solid var(--aw-ouro); border-radius: 6px; padding: 8px 10px; }
 .aw-loc-n { font-weight: 700; margin-bottom: 3px; }
 .aw-loc-r { font-size: 0.92em; color: #4a3b29; }
-/* tema escuro do Foundry pinta as linhas das tabelas: neutraliza dentro dos diários */
 .aw-doc table tr, .aw-doc table tbody, .aw-doc table thead { background: transparent !important; }
 .aw-doc table { color: var(--aw-tinta); }
 .aw-doc table:not(.aw-tabela) th { background: transparent; }
 .aw-doc a.content-link i { color: var(--aw-azul); }
 
-/* narração embaixo das imagens dos diários (19/11/2026) */
 .aw-diario .journal-entry-page.image figcaption { margin: 0.9em auto 0; max-width: 46em; padding: 0.7em 1.1em; text-align: left; font-style: italic; font-size: 1.08em; line-height: 1.55;
   border-left: 3px solid #b8791f; background: rgba(184, 121, 31, 0.10); border-radius: 0 6px 6px 0; }
 .aw-diario .journal-entry-page.image figcaption:empty { display: none; }
 
-/* botões de cena em cima de cada ilustração dos diários (só o mestre vê) */
 .aw-diario .aw-cena { display: flex; gap: 8px; margin: 0 0 10px; }
 .aw-diario .aw-cena button { flex: 0 1 auto; width: auto; min-height: 32px; height: auto; padding: 5px 14px; display: inline-flex; align-items: center; gap: 7px; border-radius: 5px;
   border: 1px solid #5a3fb0; background: #7b55d6; color: #fff; font-weight: 600; font-size: 13px; cursor: var(--cursor-pointer, pointer); line-height: 1.2; }
@@ -99,10 +95,8 @@
 .aw-diario .aw-cena button[data-aw-cena="ver"]:hover, .aw-diario .aw-cena button[data-aw-cena="criar"]:hover { background: rgba(123, 85, 214, 0.15); }
 .aw-diario.theme-dark .aw-cena button[data-aw-cena="ver"], .aw-diario.theme-dark .aw-cena button[data-aw-cena="criar"] { color: #d9c8ff; }
 
-/* assinatura do Arcano Lab no fim das configurações do módulo */
 .arcano-westruun-painel.aw-cfg-assinatura { margin-top: 14px; color: #ece7f5; }
 .arcano-westruun-painel.aw-cfg-assinatura .aw-assinatura { margin: 0; }
 
-/* aviso de mapa de batalha que ainda vai ser lançado (na Descrição do local) */
 .aw-embreve { margin: 1em 0 0; padding: .6em .9em; border: 1px solid #c9a227; border-left-width: 4px; border-radius: 6px; background: rgba(124, 77, 255, .08); }
 .aw-embreve a { font-weight: bold; }

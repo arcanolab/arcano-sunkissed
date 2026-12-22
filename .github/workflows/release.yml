@@ -1,6 +1,6 @@
-# Publica o zip e o module.json quando você cria uma release (tag vX.Y.Z).
-# Para refazer os arquivos de uma release que já existe com o código atual da main:
-#   Actions → Release → Run workflow → informe a tag (ex.: v1.3.0).
+# Uploads the zip and module.json when a release is published (tag vX.Y.Z).
+# To rebuild the files of an existing release from the current main branch:
+#   Actions → Release → Run workflow → enter the tag (e.g. v1.0.0).
 name: Release
 on:
   release:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Tag da release a atualizar (ex.: v1.3.0)"
+        description: "Release tag to update (e.g. v1.0.0)"
         required: true
 concurrency:
   group: release
@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Versão e links do manifest
+      - name: Set version and manifest links
         run: |
           TAG="${{ github.event.inputs.tag || github.ref_name }}"
           V="${TAG#v}"
@@ -30,9 +30,9 @@ jobs:
             | .manifest = "https://github.com/\($repo)/releases/latest/download/module.json"
             | .download = "https://github.com/\($repo)/releases/download/\($tag)/arcano-sunkissed.zip"
           ' module.json > m.json && mv m.json module.json
-      - name: Empacotar
+      - name: Build the zip
         run: |
-          zip -r -q arcano-sunkissed.zip module.json scripts styles packs assets CREDITOS.md LEIAME.md \
+          zip -r -q arcano-sunkissed.zip module.json scripts styles packs assets CREDITS.md README.md \
             -x "packs/*/LOCK" "packs/*/LOG" "packs/*/LOG.old" "*.bak"
           ls -la arcano-sunkissed.zip
       - uses: softprops/action-gh-release@v2
