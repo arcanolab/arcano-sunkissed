@@ -1,10 +1,10 @@
 {
   "id": "arcano-sunkissed",
   "title": "Sunkissed — Tavern and Inn (Arcano Lab)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "url": "https://github.com/arcanolab/arcano-sunkissed",
   "manifest": "https://github.com/arcanolab/arcano-sunkissed/releases/latest/download/module.json",
-  "download": "https://github.com/arcanolab/arcano-sunkissed/releases/download/v1.0.0/arcano-sunkissed.zip",
+  "download": "https://github.com/arcanolab/arcano-sunkissed/releases/download/v1.1.0/arcano-sunkissed.zip",
   "authors": [
     {
       "name": "Arcano Lab"
@@ -14,7 +14,7 @@
     "minimum": "14",
     "verified": "14"
   },
-  "description": "The Sunkissed, a tavern and inn in Westruun (Tal'Dorei), built on 4 native Foundry v14 levels: cellar, ground floor, upper floor and roof. Animated doors and windows, secret doors, lights, proximity sounds, floor changes, falls, minecarts, NPCs with sheets already in place, a location journal pinned on the map and playlists. One-click import from the Adventure compendium.",
+  "description": "The Sunkissed, a tavern and inn in Westruun (Tal'Dorei), built on 4 native Foundry v14 levels: cellar, ground floor, upper floor and roof. Animated doors and windows, secret doors, lights, proximity sounds, floor changes, falls, minecarts, NPCs with sheets already in place, a location journal pinned on the map and playlists. One-click import from the Adventure compendium, in English or Brazilian Portuguese.",
   "esmodules": [
     "scripts/main.mjs"
   ],
@@ -39,11 +39,34 @@
       }
     ]
   },
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
   "packs": [
     {
       "name": "sunkissed",
       "label": "Sunkissed — Tavern and Inn",
       "path": "packs/sunkissed",
+      "type": "Adventure",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "sunkissed-pt",
+      "label": "Sunkissed — Taverna e Estalagem",
+      "path": "packs/sunkissed-pt",
       "type": "Adventure",
       "system": "dnd5e",
       "ownership": {

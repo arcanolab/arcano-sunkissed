@@ -1,6 +1,8 @@
 # Sunkissed — Tavern and Inn
 
-A battle map module for **Foundry VTT v14** and **dnd5e 5.0+**: the Sunkissed, a tavern and inn in Westruun (Tal'Dorei), fully configured. Version 1.0.0.
+**English** · [Português (Brasil)](LEIAME.md)
+
+A battle map module for **Foundry VTT v14** and **dnd5e 5.0+**: the Sunkissed, a tavern and inn in Westruun (Tal'Dorei), fully configured, in **English and Brazilian Portuguese**. Version 1.1.0.
 
 ![The four levels: roof, upper floor, ground floor and cellar](https://raw.githubusercontent.com/arcanolab/arcano-sunkissed/main/docs/four-levels.jpg)
 
@@ -9,6 +11,8 @@ A battle map module for **Foundry VTT v14** and **dnd5e 5.0+**: the Sunkissed, a
 2. Enable **Sunkissed — Tavern and Inn (Arcano Lab)** in your world.
 3. Open the **Compendium** tab → **Sunkissed — Tavern and Inn** → open the adventure → **Import**.
 4. Open the scene **Sunkissed — Tavern and Inn**.
+
+The Portuguese version is in the second compendium, **Sunkissed — Taverna e Estalagem**. Import only one of them: both share the same scene, actors and journals, so importing the other one later switches the texts to that language.
 
 Importing again overwrites the scene, actors and journals from this package, so back up any changes you made to them. Keep the module installed after importing: the scene loads its images and sounds from it.
 

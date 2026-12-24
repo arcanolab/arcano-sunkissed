@@ -32,7 +32,7 @@ jobs:
           ' module.json > m.json && mv m.json module.json
       - name: Build the zip
         run: |
-          zip -r -q arcano-sunkissed.zip module.json scripts styles packs assets CREDITS.md README.md \
+          zip -r -q arcano-sunkissed.zip module.json scripts styles lang packs assets CREDITS.md README.md LEIAME.md \
             -x "packs/*/LOCK" "packs/*/LOG" "packs/*/LOG.old" "*.bak"
           ls -la arcano-sunkissed.zip
       - uses: softprops/action-gh-release@v2

@@ -3,7 +3,7 @@
 const MOD = "arcano-sunkissed", CENA = "SunkissedCenaV4a";
 Hooks.once("ready", () => {
   if (!game.users.activeGM?.isSelf || game.scenes.get(CENA)) return;
-  ui.notifications.info("Sunkissed: open the “Sunkissed — Tavern and Inn” compendium (Compendium tab), click the adventure, then Import to create the scene, NPCs and journals.", {permanent: true});
+  ui.notifications.info(game.i18n.localize("ARCANO-SUNKISSED.Importar"), {permanent: true});
 });
 
 /* This module's journals use the light (parchment) theme without changing the rest of Foundry. If the Westruun module is active, it already handles this. */
